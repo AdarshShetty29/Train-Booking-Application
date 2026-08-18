@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.vscode/
+.env
+database/train_booking.db
